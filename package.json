@@ -1,0 +1,34 @@
+{
+  "name": "gaia-science-shop",
+  "version": "1.0.0",
+  "description": "Modern laboratory equipment and supplies e-commerce website for Gaia Science",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "build": "echo 'No build process needed for static site'",
+    "dev": "npx serve . -l 3000",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "science",
+    "laboratory",
+    "equipment",
+    "e-commerce",
+    "shop",
+    "research",
+    "scientific"
+  ],
+  "author": "Gaia Science",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/gaia-science-shop.git"
+  },
+  "homepage": "https://gaia-science-shop.vercel.app"
+}
